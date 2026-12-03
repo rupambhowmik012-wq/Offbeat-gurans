@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no" />
+  <meta name="description" content="Offbeat Gurans — feel the nature closer. A peaceful nature camping escape in the hills of West Bengal." />
+  <title>Offbeat Gurans | Feel The Nature Closer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Asap+Condensed:wght@700&family=Bebas+Neue&family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Offbeat Gurans home">
+      <img src="logo.png" class="logo-png" alt="Logo">
+      <span><strong>OFFBEAT</strong><b>GURANS</b><small>FEEL THE NATURE CLOSER</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#packages">Packages</a>
+      <a href="#nearby">Nearby</a><a href="#gallery">Gallery</a><a href="#how-to-reach">How to Reach</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-small" href="#packages">Book Now ↗</a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  </header>
+
+  <div class="mobile-nav" aria-hidden="true">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#packages">Packages</a>
+    <a href="#nearby">Nearby</a><a href="#gallery">Gallery</a><a href="#how-to-reach">How to Reach</a><a href="#contact">Contact</a>
+    <a class="btn" href="#packages">Book Your Stay ↗</a>
+  </div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">WELCOME TO OFFBEAT GURANS</p>
+        <h1>FEEL THE NATURE<br><em>CLOSER</em> 
+          <img src="leaf.png" class="leaf-png" alt="">
+        </h1>
+        <p class="hero-copy">Experience the raw beauty of the hills, fresh air, cozy stays, and moments you’ll never forget.</p>
+        <div class="hero-actions">
+          <a class="btn btn-hero-book" href="#packages">Book Now ↗</a>
+          <a class="btn btn-ghost" href="#gallery">Watch Moments ◉</a>
+        </div>
+        <div class="slider-wrapper">
+          <div class="hero-features" id="feature-slider">
+            <div class="feature-pill">
+              <img src="scenic location.png" class="pill-png" alt="Scenic Icon">
+              <div class="pill-text"><strong>Scenic Location</strong><small>Hills & Rivers</small></div>
+            </div>
+            <div class="feature-pill">
+              <img src="stay.png" class="pill-png" alt="Cozy Icon">
+              <div class="pill-text"><strong>Cozy Stay</strong><small>Tents & Cabins</small></div>
+            </div>
+            <div class="feature-pill">
+              <img src="food.png" class="pill-png" alt="Food Icon">
+              <div class="pill-text"><strong>Delicious Food</strong><small>Local Cuisine</small></div>
+            </div>
+            <div class="feature-pill">
+              <img src="memories.png" class="pill-png" alt="Memories Icon">
+              <div class="pill-text"><strong>Unforgettable</strong><small>Memories</small></div>
+            </div>
+          </div>
+          <button class="swipe-arrow" id="slide-right" aria-label="Next">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+        <div class="slider-dots" id="slider-dots"><i class="active"></i><i></i><i></i></div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-inner">
+        <div class="about-copy">
+          <p class="eyebrow">ABOUT US</p>
+          <h2>A Perfect Escape<br>Into <em>Nature</em> <img src="leafabout.png" class="about-leaf-png" alt=""></h2>
+          <p>Offbeat Gurans is a quiet camping destination surrounded by lush green hills, fresh air, and breathtaking views. It’s a place to relax, unwind, and reconnect with nature.</p>
+          <div class="about-action-row">
+            <div class="about-btn-stage" id="about-btn-stage">
+              <a class="btn" id="about-know-btn" href="https://wa.me/918100230486?text=Hello%20Offbeat%20Gurans!%20%F0%9F%8C%BF%20I%20visited%20your%20website%20and%20would%20love%20to%20know%20more%20about%20staying%20at%20your%20campsite%20in%20Mangzing." target="_top" rel="noopener noreferrer">Know More About Us ↗</a>
+              <canvas id="about-butterfly-canvas" aria-hidden="true"></canvas>
+            </div>
+            <div class="about-rock-stage" id="about-rock-stage">
+              <img src="rockabout.png" alt="Offbeat Gurans signboard" class="about-rock-png">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dark-section" id="packages">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="eyebrow">OUR PACKAGES</p>
+          <h2>Choose Your <em>Perfect</em> Stay</h2>
+        </div>
+        <div class="package-grid">
+          <article class="package-card">
+            <div class="package-image">
+              <img src="advanturetent.png" alt="Adventure Tent open-sky camping">
+              <span>Adventure Pick</span>
+            </div>
+            <div class="package-body">
+              <h3>Adventure Tent</h3>
+              <p class="package-tagline">Open-sky camping tent (without shed/hut)</p>
+              <div class="package-meta">
+                <span><img src="clock.png" class="meta-icon" alt=""> 1 Night / 24 Hrs</span>
+                <span><img src="breakfast.png" class="meta-icon" alt=""> All Meals Included</span>
+                <span><img src="user.png" class="meta-icon" alt=""> Up to 2 Guests / Tent</span>
+              </div>
+              <div class="package-bottom">
+                <p><strong>₹1,200</strong> / Per Person</p>
+                <div class="package-actions">
+                  <button class="btn btn-small btn-outline" type="button" data-open-details="adventure">Details</button>
+                  <button class="btn btn-small" type="button" data-open-booking data-package="Adventure Tent">Book Now</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="package-card">
+            <div class="package-image">
+              <img src="tenthut.png" alt="Tent Hut under a bamboo shed">
+              <span>Popular</span>
+            </div>
+            <div class="package-body">
+              <h3>Tent Hut</h3>
+              <p class="package-tagline">Cozy tent set inside a covered hut shed</p>
+              <div class="package-meta">
+                <span><img src="clock.png" class="meta-icon" alt=""> 1 Night / 24 Hrs</span>
+                <span><img src="breakfast.png" class="meta-icon" alt=""> All Meals Included</span>
+                <span><img src="user.png" class="meta-icon" alt=""> Up to 2 Guests / Tent</span>
+              </div>
+              <div class="package-bottom">
+                <p><strong>₹1,500</strong> / Per Person</p>
+                <div class="package-actions">
+                  <button class="btn btn-small btn-outline" type="button" data-open-details="tenthut">Details</button>
+                  <button class="btn btn-small" type="button" data-open-booking data-package="Tent Hut">Book Now</button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="amenities">
+          <p class="eyebrow">CAMPING AMENITIES</p>
+          <div class="amenity-grid">
+            <div><img src="camping.png" class="amenity-icon" alt="Camping"><span>Camping</span></div>
+            <div><img src="adventure.png" class="amenity-icon" alt="Adventure Activities"><span>Adventure Activities</span></div>
+            <div><img src="bonfire.png" class="amenity-icon" alt="Bonfire"><span>Bonfire</span></div>
+            <div><img src="organic-food.png" class="amenity-icon" alt="Organic Food"><span>Organic Food</span></div>
+            <div><img src="trekking.png" class="amenity-icon" alt="Trekking"><span>Trekking</span></div>
+            <div><img src="music.png" class="amenity-icon" alt="Music"><span>Music</span></div>
+            <div><img src="knowing-plants.png" class="amenity-icon" alt="Knowing Plants"><span>Knowing Plants</span></div>
+            <div><img src="games.png" class="amenity-icon" alt="Games"><span>Games</span></div>
+            <div><img src="farming.png" class="amenity-icon" alt="Farming"><span>Farming</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section nearby-section" id="nearby">
+      <div class="section-inner">
+        <div class="section-heading light-heading">
+          <p class="eyebrow">NEARBY PLACES</p>
+          <h2>Explore Around <em>Gurans</em></h2>
+        </div>
+        <ul class="nearby-list">
+          <li><span>Mangzing View point</span><a class="nearby-map-btn" href="https://maps.app.goo.gl/fA1BYESYaHYRSQeR8?g_st=ac" target="_blank" rel="noreferrer">Map ↗</a></li>
+          <li><span>Pubung River Camp</span><a class="nearby-map-btn" href="https://maps.app.goo.gl/56tfdtkshDTYAJAU7?g_st=ac" target="_blank" rel="noreferrer">Map ↗</a></li>
+          <li><span>Pubung View point</span><a class="nearby-map-btn" href="https://maps.app.goo.gl/GcvJkZLa1yLZL5Z59?g_st=ac" target="_blank" rel="noreferrer">Map ↗</a></li>
+          <li><span>Geetkhola</span><a class="nearby-map-btn" href="https://maps.app.goo.gl/yLNXV7Cu16CVsNJ1A?g_st=ac" target="_blank" rel="noreferrer">Map ↗</a></li>
+          <li><span>Jhandi</span><a class="nearby-map-btn" href="https://maps.app.goo.gl/xrq7HULSreJTfUND8?g_st=ac" target="_blank" rel="noreferrer">Map ↗</a></li>
+          <li><span>Lava</span><a class="nearby-map-btn" href="https://maps.app.goo.gl/xLEeU2ZE7DREGM3cA?g_st=ac" target="_blank" rel="noreferrer">Map ↗</a></li>
+          <li><span>Rishap</span><a class="nearby-map-btn" href="https://maps.app.goo.gl/XYpWDAfLQCdcwT9b8?g_st=ac" target="_blank" rel="noreferrer">Map ↗</a></li>
+          <li><span>Changey Falls</span><a class="nearby-map-btn" href="https://maps.app.goo.gl/uYfJhjbgmbjchz88A?g_st=ac" target="_blank" rel="noreferrer">Map ↗</a></li>
+          <li><span>Samabiong Tea Garden</span><a class="nearby-map-btn" href="https://maps.app.goo.gl/Xm2Pu3LGt6Sqsfwr8?g_st=ac" target="_blank" rel="noreferrer">Map ↗</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="section-inner">
+        <div class="section-heading light-heading">
+          <p class="eyebrow">GALLERY</p>
+          <h2>Moments to Remember</h2>
+        </div>
+        <div class="gallery-grid">
+          <button class="gallery-item tall" type="button" data-index="0" data-caption="Campsite overlooking the misty hills">
+            <img src="camp-view.jpg" alt="Campsite overlooking the hills">
+            <span class="gallery-glare"></span>
+            <span class="gallery-badge">01 · Hill View</span>
+          </button>
+          <button class="gallery-item" type="button" data-index="1" data-caption="Cozy tent under bamboo shelter">
+            <img src="camp-closeup.jpg" alt="Close view of camping tent">
+            <span class="gallery-glare"></span>
+            <span class="gallery-badge">02 · Tent Hut</span>
+          </button>
+          <button class="gallery-item" type="button" data-index="2" data-caption="Misty tents in the hills">
+            <img src="misty-tents.jpg" alt="Misty campsite">
+            <span class="gallery-glare"></span>
+            <span class="gallery-badge">03 · Misty Tents</span>
+          </button>
+          <button class="gallery-item wide" type="button" data-index="3" data-caption="Green campsite in bright daylight">
+            <img src="green-camp-daylight.png" alt="Green campsite in daylight">
+            <span class="gallery-glare"></span>
+            <span class="gallery-badge">04 · Daylight Camp</span>
+          </button>
+        </div>
+        <div class="gallery-actions">
+          <a class="btn btn-small" id="gallery-more-btn" href="https://photos.app.goo.gl/iNftnwhgdwFsZb4w8" target="_top" rel="noopener noreferrer">View More Photos ↗</a>
+        </div>
+        <p class="gallery-note">Real moments from the hills, shared through the official Offbeat Gurans social pages.</p>
+        <div class="social-links">
+          <a href="https://instagram.com/offbeat_gurans" target="_blank" rel="noreferrer">Instagram ↗</a>
+          <a href="https://www.facebook.com/share/12ButaVwvde/" target="_blank" rel="noreferrer">Facebook ↗</a>
+          <a href="https://youtube.com/@offbeatgurans" target="_blank" rel="noreferrer">YouTube ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reach-section" id="how-to-reach">
+      <div class="section-inner">
+        <div class="reach-header">
+          <div class="section-heading light-heading">
+            <p class="eyebrow">ROUTE &amp; TRAVEL GUIDE</p>
+            <h2>How to Reach <em>Offbeat Gurans</em></h2>
+          </div>
+          <a class="btn btn-small" href="https://maps.app.goo.gl/tLwUzqixNi3ahurH6" target="_top" rel="noopener noreferrer">Open Google Location ↗</a>
+        </div>
+
+        <div class="reach-tabs" role="tablist" aria-label="Choose your travel route">
+          <button class="reach-tab active" type="button" data-route="newmal">Train · New Mal Jn. (1.5 hr)</button>
+          <button class="reach-tab" type="button" data-route="njp">Train · New Jalpaiguri (2.5 hr)</button>
+          <button class="reach-tab" type="button" data-route="owncar">Own / Rented Car</button>
+        </div>
+
+        <div class="reach-timeline" id="reach-timeline"></div>
+      </div>
+    </section>
+
+    <section class="testimonial" id="reviews">
+      <div class="section-inner">
+        <div class="testimonial-head">
+          <div>
+            <p class="eyebrow">WHAT OUR GUESTS SAY</p>
+            <h2>Guest <em>Reviews</em></h2>
+          </div>
+          <a class="google-reviews-link" href="https://maps.app.goo.gl/tLwUzqixNi3ahurH6" target="_top" rel="noopener noreferrer">Google Maps Reviews ↗</a>
+        </div>
+
+        <div class="review-stage">
+          <button class="review-arrow review-prev" type="button" id="review-prev" aria-label="Previous review">‹</button>
+
+          <div class="review-carousel" id="review-carousel" tabindex="0" aria-label="Guest reviews slider">
+            <div class="review-track" id="review-track">
+              <div class="quote-card">
+                <div class="quote-top">
+                  <span class="quote-mark">“</span>
+                  <div class="stars">★★★★★</div>
+                </div>
+                <p class="review-text" data-full-text="Visitors say this campsite offers a unique experience with well-decorated tents, comfortable beds, and clean, well-maintained bathrooms. They also highlight the delicious, home-style food and the peaceful, natural environment. Guests mention the management's exceptional hospitality, friendly demeanor, and engaging conversations.">Visitors say this campsite offers a unique experience with well-decorated tents, comfortable beds, and clean, well-maintained bathrooms. They also highlight the delicious, home-style food and the peaceful, natural environment.</p>
+                <div class="quote-footer">
+                  <small>Guest Review · Google Maps</small>
+                  <button class="review-read-more" type="button">Read more</button>
+                </div>
+              </div>
+
+              <div class="quote-card">
+                <div class="quote-top">
+                  <span class="quote-mark">“</span>
+                  <div class="stars">★★★★★</div>
+                </div>
+                <p class="review-text" data-full-text="I just simply love it.. it's like you have went to a piece of heaven. Arnab da is the BEST. you will not regret a second you spent there... I will also share some pics for you guys . Please go and visit gurans off beat camp. JUST AN ADVICE.. If you love to draw then please carry your brushes.. I hope we will meet one day there.. see you soon folks. ❤️">I just simply love it.. it's like you have went to a piece of heaven. Arnab da is the BEST. you will not regret a second you spent there... I will also share some pics for you guys . Please go and visit gurans off beat camp.</p>
+                <div class="quote-footer">
+                  <small>Guest Review · Google Maps</small>
+                  <button class="review-read-more" type="button">Read more</button>
+                </div>
+              </div>
+
+              <div class="quote-card">
+                <div class="quote-top">
+                  <span class="quote-mark">“</span>
+                  <div class="stars">★★★★★</div>
+                </div>
+                <p class="review-text" data-full-text="Good place for them who want to explore nature from grass root level. This is a remote area, where you will find yourself on the mountains. Near by &quot;Three sister&quot; waterfall one of the best scene.">Good place for them who want to explore nature from grass root level. This is a remote area, where you will find yourself on the mountains. Near by "Three sister" waterfall one of the best scene.</p>
+                <div class="quote-footer">
+                  <small>Guest Review · Google Maps</small>
+                  <button class="review-read-more" type="button">Read more</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button class="review-arrow review-next" type="button" id="review-next" aria-label="Next review">›</button>
+        </div>
+
+        <div class="review-dots" id="review-dots" role="tablist" aria-label="Select review">
+          <button type="button" class="active" data-slide="0" aria-label="Review 1"></button>
+          <button type="button" data-slide="1" aria-label="Review 2"></button>
+          <button type="button" data-slide="2" aria-label="Review 3"></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#home"><img src="logo.png" class="logo-png" alt="Logo"><span><strong>OFFBEAT</strong><b>GURANS</b><small>FEEL THE NATURE CLOSER</small></span></a>
+        <p>A perfect escape into the raw beauty of the hills, fresh air, and peaceful camping moments.</p>
+        <a class="map-link" href="https://maps.app.goo.gl/tLwUzqixNi3ahurH6" target="_blank" rel="noreferrer">📍 View Google Location ↗</a>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#packages">Packages</a>
+        <a href="#nearby">Nearby Places</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#how-to-reach">How to Reach</a>
+        <a href="#reviews">Guest Reviews</a>
+      </div>
+      <div class="footer-links">
+        <h4>Get In Touch</h4>
+        <a href="https://instagram.com/offbeat_gurans" target="_blank">Instagram</a>
+        <a href="https://www.facebook.com/share/15wa2KccTb/" target="_blank">Facebook Account</a>
+        <a href="https://youtube.com/@offbeatgurans" target="_blank">YouTube</a>
+        <a href="https://maps.app.goo.gl/tLwUzqixNi3ahurH6" target="_blank">Location</a>
+      </div>
+      <div class="copyright">© <span id="year"></span> Offbeat Gurans. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <div class="modal" id="booking-modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="booking-title">
+      <button class="modal-close" aria-label="Close booking form">×</button>
+      <p class="eyebrow">PLAN YOUR ESCAPE</p><h2 id="booking-title">Book Your Stay</h2>
+      <form id="booking-form">
+        <label>Name<input name="name" required placeholder="Your name"></label>
+        <label>Phone / WhatsApp<input name="phone" required placeholder="Your contact number"></label>
+        <div class="form-field">
+          <span class="field-label">Package</span>
+          <input type="hidden" name="package" id="booking-package-input" value="Adventure Tent — ₹1,200 / Per Person">
+          <div class="locked-package-box" id="booking-package-display">Adventure Tent — ₹1,200 / Per Person</div>
+        </div>
+        <label>Preferred date<input type="date" name="date" required></label>
+        <div class="form-field">
+          <span class="field-label">Select Person (Guests)</span>
+          <input type="hidden" name="guests" id="booking-guests-input" value="2">
+          <button type="button" class="custom-select-trigger" id="guests-trigger" aria-haspopup="dialog" aria-expanded="false">
+            <span id="guests-trigger-text">2 Guests</span>
+            <span class="custom-select-caret">▾</span>
+          </button>
+        </div>
+        <button class="btn" type="submit">Book Now ↗</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal guests-picker-modal" id="guests-picker-modal" aria-hidden="true">
+    <div class="guests-picker-card" role="dialog" aria-modal="true" aria-labelledby="guests-picker-title">
+      <div class="guests-picker-head">
+        <div>
+          <span class="eyebrow">GROUP SIZE</span>
+          <h3 id="guests-picker-title">Select Person</h3>
+        </div>
+        <button type="button" class="modal-close" id="guests-picker-close" aria-label="Close guest selector">×</button>
+      </div>
+      <div class="guests-grid" id="guests-grid" role="listbox" aria-label="Select number of persons"></div>
+    </div>
+  </div>
+
+  <div class="modal" id="details-modal" aria-hidden="true">
+    <div class="modal-card details-modal-card" id="details-modal-card" role="dialog" aria-modal="true" aria-labelledby="details-title">
+      <button class="modal-close" id="details-close" aria-label="Close package details">×</button>
+      <p class="eyebrow" id="details-eyebrow">PACKAGE DETAILS</p>
+      <div class="details-header">
+        <h2 id="details-title">Adventure Tent</h2>
+        <span class="details-price" id="details-price">₹1,200 <small>/ PP</small></span>
+      </div>
+      <p class="details-sub">Per Head / Per Night Accommodation with Food · Up to 2 guests per tent (charges apply per person)</p>
+      <div class="details-highlight" id="details-stay-info"></div>
+      <div class="details-timings">
+        <div><span>Check-in</span><strong>12:00 PM</strong></div>
+        <div><span>Check-out</span><strong>11:00 AM</strong></div>
+      </div>
+      <div class="details-block">
+        <h4>Food Menu (Included)</h4>
+        <ul class="menu-list">
+          <li>
+            <div class="menu-head"><strong>Welcome Drink</strong><span>Day 1 · At Check-in</span></div>
+            <p>Tea / Homemade Buttermilk</p>
+          </li>
+          <li>
+            <div class="menu-head"><strong>Lunch</strong><span>1:00 PM – 2:30 PM</span></div>
+            <p>Rice, Dal, Egg Curry, Seasonal Sabji / Local Sag, Papad</p>
+          </li>
+          <li>
+            <div class="menu-head"><strong>Dinner</strong><span>8:30 PM – 9:30 PM</span></div>
+            <p>Rice, Dal, Aachar, Chicken</p>
+          </li>
+          <li>
+            <div class="menu-head"><strong>Next Day Breakfast</strong><span>8:00 AM – 9:30 AM</span></div>
+            <p>Tea with Maggi / Thukpa / Bread Omelette</p>
+          </li>
+        </ul>
+      </div>
+      <div class="details-block">
+        <h4>Extra on Demand</h4>
+        <div class="extras-grid">
+          <div><span>Bonfire (6 kg Wood)</span><strong>₹500</strong></div>
+          <div><span>BBQ Chicken</span><strong>₹800 / kg</strong></div>
+          <div><span>Bamboo Chicken</span><strong>₹950 / kg</strong></div>
+          <div><span>Beer Can Chicken</span><strong>₹200 / can</strong></div>
+        </div>
+      </div>
+      <button class="btn" type="button" id="details-book-btn">Book This Stay ↗</button>
+      <div class="details-scroll-cue" id="details-scroll-cue" aria-hidden="true">
+        <span>Slide down for more details ↓</span>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
